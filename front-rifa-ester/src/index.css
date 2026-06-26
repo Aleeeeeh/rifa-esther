@@ -1,16 +1,16 @@
 @import url('https://fonts.googleapis.com/css2?family=Quicksand:wght@400;500;600;700&display=swap');
 
 :root {
-  --color-primary: #FFB6C1; /* Light Pink */
-  --color-primary-dark: #FF9EAB;
-  --color-secondary: #ADD8E6; /* Light Blue */
-  --color-secondary-dark: #91C8D9;
-  --color-accent: #FFD700; /* Gold */
+  --color-primary: #D81B60; /* Vivid Pink (High Contrast) */
+  --color-primary-dark: #AD1457;
+  --color-secondary: #0288D1; /* Vivid Blue (High Contrast) */
+  --color-secondary-dark: #01579B;
+  --color-accent: #FF8F00; /* Vivid Amber */
   --color-bg: #FFF5F7; /* Very light pink background */
-  --color-text: #4A4A4A;
+  --color-text: #121212; /* Near black for high readability */
   --color-white: #FFFFFF;
-  --color-success: #88D49E; /* Soft Green */
-  --color-danger: #FF8A8A; /* Soft Red */
+  --color-success: #2E7D32; /* Strong Green */
+  --color-danger: #D32F2F; /* Strong Red */
   
   --font-main: 'Quicksand', sans-serif;
   
@@ -90,22 +90,22 @@ a {
 
 .btn-primary {
   background-color: var(--color-primary);
-  color: var(--color-text);
+  color: var(--color-white);
 }
 
 .btn-primary:hover {
   background-color: var(--color-primary-dark);
-  color: white;
+  color: var(--color-white);
 }
 
 .btn-secondary {
   background-color: var(--color-secondary);
-  color: var(--color-text);
+  color: var(--color-white);
 }
 
 .btn-secondary:hover {
   background-color: var(--color-secondary-dark);
-  color: white;
+  color: var(--color-white);
 }
 
 /* Custom SweetAlert styles */
@@ -124,7 +124,7 @@ a {
 
 .swal-custom-confirm {
   background-color: var(--color-primary) !important;
-  color: var(--color-text) !important;
+  color: var(--color-white) !important;
   border-radius: var(--radius-full) !important;
   font-family: var(--font-main) !important;
   font-weight: 600 !important;
