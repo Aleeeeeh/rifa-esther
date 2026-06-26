@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("ApiChaRifaEster")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+9fc45a564df2feb1c50109fa9ab6ddf5772231fe")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+aeda4c286d458ff78ee3b402e1e8dd0408c85478")]
 [assembly: System.Reflection.AssemblyProductAttribute("ApiChaRifaEster")]
 [assembly: System.Reflection.AssemblyTitleAttribute("ApiChaRifaEster")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
